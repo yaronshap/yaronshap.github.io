@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CIS432 grader – privacy policy</title>
+<link rel="canonical" href="https://yaronshap.github.io/cis432-grader-privacy.html">
+<style>
+  body { font-family: Georgia, serif; max-width: 42rem; margin: 3rem auto; padding: 0 1rem; line-height: 1.55; color: #222; }
+  h1 { font-size: 1.6rem; } h2 { font-size: 1.15rem; margin-top: 2rem; }
+  a { color: #1a5276; }
+</style>
+</head>
+<body>
+<h1>CIS432 grader – privacy policy</h1>
+<p><em>Last updated: November 25, 2026</em></p>
+
+<p>The <strong>CIS432 grader</strong> is a small web application used by Yaron Shaposhnik (Simon Business School,
+University of Rochester) to grade homework notebooks submitted by students of the course CIS432, Machine Learning for
+Business Analytics. This page explains what information the application handles and how.</p>
+
+<h2>Who uses Google sign-in</h2>
+<p>Students do <strong>not</strong> sign in with Google. The only Google account connected to the application is the
+instructor's own account. The application uses that account's authorization to write to a spreadsheet and a Drive folder
+owned by the instructor, and to read notebooks that students have chosen to share.</p>
+
+<h2>Information collected from students</h2>
+<ul>
+  <li>The name and university e-mail address a student types on the submission page.</li>
+  <li>The link to the student's Google Colab notebook, and the contents of that notebook.</li>
+  <li>The grading result: score, which tests passed or failed, and the time of submission.</li>
+</ul>
+
+<h2>How Google user data is used</h2>
+<p>The application accesses the following data through Google APIs, acting as the instructor:</p>
+<ul>
+  <li><strong>Google Drive:</strong> reads a submitted notebook when the student has shared it, and stores a copy of each
+    graded notebook in a private folder in the instructor's Drive.</li>
+  <li><strong>Google Sheets:</strong> appends one row per submission (name, e-mail, score, test results, link) to a private
+    spreadsheet owned by the instructor.</li>
+</ul>
+<p>No other Google data is read, and nothing is written outside that folder and that spreadsheet.</p>
+
+<h2>Storage and sharing</h2>
+<p>Submission records are stored in the instructor's Google account and, temporarily, in the memory and local storage
+of the server that runs the application. The data is used only for grading and course administration. It is not sold,
+shared with third parties, or used for advertising. Grades may be entered into the university's learning management
+system as part of normal course administration.</p>
+
+<h2>Retention and deletion</h2>
+<p>Records are kept for the duration of the course and for as long as university policy requires grade records to be
+retained. Students may ask the instructor to delete their submission copies at any time after grading is complete.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy: <a href="mailto:ymac344@gmail.com">ymac344@gmail.com</a>.
+Home page: <a href="https://yaronshap.github.io/">https://yaronshap.github.io/</a>.</p>
+</body>
+</html>
